@@ -1,0 +1,29 @@
+/* 1. What is React?
+Interview Answer:
+
+React is a JavaScript library used to build fast, interactive, and user-friendly user interfaces, especially for web applications.
+
+It was developed by Facebook (now Meta).
+
+React follows a component-based architecture, which means we can divide a webpage into small, reusable components.
+
+It uses a Virtual DOM to update only the necessary parts of the webpage, which improves performance.
+
+2. Important features of React
+1. Component-Based Architecture: We divide the application into small reusable components.
+2. Virtual DOM: It updates the required parts of the UI efficiently.
+3. JSX: It allows us to write HTML-like syntax inside JavaScript.
+4. One-Way Data Binding: Data flows from parent components to child components through props.
+5. Reusable Components: We can use the same component multiple times.
+6. Hooks: Hooks help us manage state and other React features in functional components.
+
+npm create vite
+vite is the bundler used to crate react app;
+
+
+
+
+
+
+
+*/
